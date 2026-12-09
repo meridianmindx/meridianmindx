@@ -1,13 +1,13 @@
 # Meridian Mind
 
-Automation and tooling account. Mostly Python, TypeScript and Go.
+A small studio that builds free tools for gamers and developers.
 
-### Packages
+## Sites
 
-- [`cold-email-suite`](https://pypi.org/project/cold-email-suite/): outbound email deliverability toolkit and templating (PyPI)
-- [`cold-email-generator`](https://pypi.org/project/cold-email-generator/): CLI for generating email sequences (PyPI)
+- [fpsmatch.com](https://fpsmatch.com): how your graphics card compares with a PS5, and whether it can run 13 popular PC games. Built on Tom's Hardware benchmark data.
+- [aiwarroom.online](https://aiwarroom.online): prices for over 300 AI models, refreshed every six hours, with calculators for what a real task costs. The price data is open under CC BY 4.0.
 
-### Elsewhere on GitHub
+## Contact
 
-Upstream fixes and CI maintenance in open-source web3 projects, and the
-[`steve-agent-arena`](https://github.com/meridianmindx/steve-agent-arena) entry for the Superteam Agent Arena.
+- fpsmatch: hello@fpsmatch.com
+- AI War Room: contact@aiwarroom.online
