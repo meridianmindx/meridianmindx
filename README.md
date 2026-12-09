@@ -9,7 +9,7 @@ A small studio that builds free tools for gamers and developers.
 
 ## Open source
 
-- [aiwarroom-mcp](https://github.com/meridianmindx/aiwarroom-mcp): a read-only MCP server that gives Claude, Cursor and other AI tools live model prices and cost estimates.
+- [aiwarroom-mcp](https://github.com/meridianmindx/aiwarroom-mcp): a read-only MCP server that gives AI coding tools such as Claude Code live model prices and cost estimates.
 
 ## Contact
 
